@@ -1,0 +1,17 @@
+.padre {
+    width: 400px;/*ancho*/
+    height: 400px;/*alto*/
+    border: 2px solid rgb(119, 0, 255);
+    left: 20px;/*left(de izquierda a derecha)bottom(abajo para arriba)*/
+    top: 50px;
+    position: absolute;
+    background-color: aqua;
+
+
+}
+.hijo {
+    width: 200px;/*ancho*/
+    height: 100px;/*alto*/
+    border: 2px solid orchid;
+
+}

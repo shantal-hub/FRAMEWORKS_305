@@ -1,0 +1,22 @@
+body {
+    background-color: rgb(221, 121,121 )
+}
+.tablero {
+    width: 480px;
+    margin: 30px ;
+    border: 5px solid white;
+}
+.fila {
+    display: flex;
+}
+.negro {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(221, 121, 121);
+}
+
+.blanco {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+}
